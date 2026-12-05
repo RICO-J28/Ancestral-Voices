@@ -7,19 +7,15 @@ document.addEventListener("DOMContentLoaded", function () {
     const noResults = document.getElementById("noResults");
     if (!storyGrid || !Array.isArray(window.AGSUR_STORIES)) return;
 
-    const imageByCategory = {
-        "Epic": "../assets/images/heritage/manobo-marsh-heritage.webp",
-        "Folktale": "../assets/images/stories/manobo-storytelling-gathering.jpg",
-        "Legend / Eco-legend": "../assets/images/heritage/manobo-cultural-gathering.jpg"
-    };
+    const defaultStoryImage = "../assets/images/stories/story-placeholder.jpg";
 
     function renderCards() {
         storyGrid.innerHTML = window.AGSUR_STORIES.map(story => {
             const categoryValue = story.category.toLowerCase().startsWith("legend") ? "legend" : story.category.toLowerCase();
-            const image = imageByCategory[story.category] || "../assets/images/stories/manobo-storytelling-gathering.jpg";
+            const image = story.image ? `../${story.image}` : defaultStoryImage;
             return `
                 <article class="story-card" data-category="${categoryValue}">
-                    <img class="story-card-image" src="${image}" alt="Illustrative image accompanying ${escapeHTML(story.title)}" loading="lazy">
+                    <img class="story-card-image" src="${image}" alt="Cover image for ${escapeHTML(story.title)}" loading="lazy" onerror="this.hidden=true; this.parentElement.classList.add('story-card-no-image');">
                     <div class="story-card-content">
                         <span class="story-category">${escapeHTML(story.category)}</span>
                         <h3>${escapeHTML(story.title)}</h3>

@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive.css">
     <link rel="icon" type="image/png" href="assets/images/logo/agsur-logo.png">
+    <meta name="theme-color" content="#244B3C">
 </head>
 <body>
 
@@ -85,6 +86,30 @@
                     community's history, traditions, and shared knowledge.
                 </p>
 
+            </div>
+        </section>
+
+
+        <!-- Recently Added Stories -->
+        <section class="recent-stories" aria-labelledby="recentStoriesTitle">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-subtitle">Explore Our Collection</p>
+                    <h2 id="recentStoriesTitle">Recently Added Stories</h2>
+                    <p>Discover the stories and voices passed down through generations.</p>
+                </div>
+            </div>
+
+            <div class="story-carousel" aria-label="Featured Manobo stories">
+                <button class="story-carousel-arrow story-carousel-prev" id="storyCarouselPrev" type="button" aria-label="Previous story">&#10094;</button>
+                <div class="story-carousel-stage" id="storyLoopTrack" aria-live="polite">
+                    <p class="story-loop-loading">Loading stories...</p>
+                </div>
+                <button class="story-carousel-arrow story-carousel-next" id="storyCarouselNext" type="button" aria-label="Next story">&#10095;</button>
+            </div>
+
+            <div class="container recent-stories-footer">
+                <a href="pages/stories.html" class="btn btn-primary">Explore All Stories</a>
             </div>
         </section>
 
@@ -169,7 +194,11 @@
         </div>
     </footer>
 
+    <script src="js/stories-data.js"></script>
+    <script src="js/home-stories.js"></script>
     <script src="js/main.js"></script>
+
+
 
 </body>
 </html>

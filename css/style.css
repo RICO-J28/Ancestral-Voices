@@ -928,22 +928,268 @@ input, select, textarea {
 }
 
 
+
+/* =========================================================
+   HOMEPAGE — CONTINUOUS RECENT STORIES CAROUSEL
+   ========================================================= */
+.recent-stories {
+    padding: 76px 0 82px;
+    overflow: hidden;
+    background: #F5F0E6;
+}
+.recent-stories .section-heading { margin-bottom: 34px; text-align: center; }
+.recent-stories .section-heading > p:last-child {
+    max-width: 660px; margin: 12px auto 0; color: #5E665E; line-height: 1.7;
+}
+.story-loop { width: 100%; overflow: hidden; position: relative; padding: 8px 0 18px; }
+.story-loop::before, .story-loop::after {
+    content: ""; position: absolute; z-index: 2; top: 0; bottom: 0;
+    width: clamp(24px, 6vw, 88px); pointer-events: none;
+}
+.story-loop::before { left: 0; background: linear-gradient(90deg, #F5F0E6, rgba(245,240,230,0)); }
+.story-loop::after { right: 0; background: linear-gradient(270deg, #F5F0E6, rgba(245,240,230,0)); }
+.story-loop-track {
+    display: flex;
+    flex-wrap: nowrap;
+    width: max-content;
+    animation: agsurStoryLoopRight 38s linear infinite;
+    animation-delay: 0s;
+    will-change: transform;
+    transform: translate3d(0, 0, 0);
+}
+.story-loop:hover .story-loop-track, .story-loop.is-paused .story-loop-track { animation-play-state: paused; }
+.story-loop-set { display: flex; flex: 0 0 auto; align-items: stretch; gap: 22px; padding: 0 11px; }
+.home-story-card {
+    --story-accent: #A9793F; position: relative; display: flex; flex-direction: column;
+    width: clamp(270px, 29vw, 360px); min-height: 285px; padding: 26px 27px 24px;
+    overflow: hidden; border: 1px solid rgba(36,75,60,.13); border-radius: 17px;
+    background: radial-gradient(circle at 100% 0%, rgba(169,121,63,.13), transparent 42%), #FFFCF5;
+    box-shadow: 0 9px 26px rgba(29,52,40,.09);
+}
+/* Individual story cover images */
+.home-story-image {
+    display: block;
+    width: calc(100% + 54px);
+    height: 160px;
+    flex: 0 0 160px;
+    margin: -26px -27px 20px;
+    object-fit: cover;
+    object-position: center;
+    background: linear-gradient(135deg, #244B3C, #547A5E 55%, #A9793F);
+    border-radius: 16px 16px 0 0;
+}
+.home-story-card.has-no-story-image .home-story-image { display: none; }
+.home-story-card::after {
+    content: ""; position: absolute; right: -34px; bottom: -48px; width: 132px; height: 132px;
+    border: 1px solid color-mix(in srgb, var(--story-accent) 32%, transparent); border-radius: 50%;
+    box-shadow: 0 0 0 13px color-mix(in srgb, var(--story-accent) 7%, transparent),
+                0 0 0 27px color-mix(in srgb, var(--story-accent) 5%, transparent);
+    pointer-events: none;
+}
+.home-story-card.epic { --story-accent: #A9793F; }
+.home-story-card.folktale { --story-accent: #547A5E; }
+.home-story-card.legend { --story-accent: #547C83; }
+.home-story-card-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 23px; }
+.home-story-category {
+    display: inline-flex; align-items: center; min-height: 27px; padding: 5px 11px;
+    border-radius: 30px; background: color-mix(in srgb, var(--story-accent) 13%, white);
+    color: #244B3C; font-size: .73rem; font-weight: 700; letter-spacing: .055em; text-transform: uppercase;
+}
+.home-story-mark { color: var(--story-accent); font-size: 1.55rem; line-height: 1; }
+.home-story-card h3 {
+    position: relative; z-index: 1; margin: 0 0 12px; color: #244B3C;
+    font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.3rem, 2vw, 1.58rem); line-height: 1.28;
+}
+.home-story-description { position: relative; z-index: 1; margin: 0 0 15px; color: #5C655D; font-size: .91rem; line-height: 1.65; }
+.home-story-location { position: relative; z-index: 1; margin: auto 0 17px; color: #77796F; font-size: .78rem; }
+.home-story-link {
+    position: relative; z-index: 1; align-self: flex-start; display: inline-flex; align-items: center; gap: 8px;
+    color: #244B3C; font-size: .9rem; font-weight: 700; text-decoration: none;
+    border-bottom: 1px solid var(--story-accent); padding-bottom: 4px; transition: color .2s ease, gap .2s ease;
+}
+.home-story-link::after { content: "→"; font-size: 1.05rem; }
+.home-story-link:hover { color: var(--story-accent); gap: 13px; }
+.home-story-link:focus-visible { outline: 3px solid var(--story-accent); outline-offset: 5px; border-radius: 2px; }
+.recent-stories-footer { display: flex; justify-content: center; margin-top: 24px; }
+.story-loop-loading { padding: 25px; color: #5C655D; }
+@keyframes agsurStoryLoopRight {
+    from { transform: translate3d(calc(-1 * var(--story-loop-distance, 50%)), 0, 0); }
+    to   { transform: translate3d(0, 0, 0); }
+}
+@media (max-width: 600px) {
+    .recent-stories { padding: 58px 0 64px; }
+   .story-loop-track { animation-duration: 32s; }
+    .story-loop-set { gap: 15px; padding: 0 7px; }
+    .home-story-card { width: min(78vw, 310px); min-height: 275px; padding: 23px 22px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    /* Keep the requested automatic carousel, but move it more slowly. */
+    .story-loop-track { animation-duration: 90s; }
+}
+
+/* =========================================================
+   SMOOTH CENTER-FOCUSED STORY CAROUSEL
+   ========================================================= */
+.story-carousel {
+    position: relative;
+    width: min(100% - 40px, 1120px);
+    min-height: 485px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.story-carousel-stage {
+    position: relative;
+    width: 100%;
+    height: 455px;
+    perspective: 1200px;
+    transform-style: preserve-3d;
+}
+.story-carousel-stage .home-story-card {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: min( min(76vw, 560px), 560px );
+    min-height: 420px;
+    transform: translate3d(-50%, -50%, -90px) translateX(var(--card-x, 145%)) scale(.66);
+    opacity: 0;
+    pointer-events: none;
+    filter: saturate(.78) brightness(.96);
+    backface-visibility: hidden;
+    transform-origin: center center;
+    will-change: transform, opacity, filter, box-shadow;
+    transition:
+        transform 1.5s cubic-bezier(.22, .75, .25, 1),
+        opacity 1.5s cubic-bezier(.22, .75, .25, 1),
+        filter 1.5s cubic-bezier(.22, .75, .25, 1),
+        box-shadow 1.5s cubic-bezier(.22, .75, .25, 1);
+}
+.story-carousel-stage .home-story-card.is-center {
+    transform: translate3d(-50%, -50%, 55px) translateX(0) scale(1);
+    opacity: 1;
+    pointer-events: auto;
+    filter: saturate(1) brightness(1) blur(0);
+    box-shadow: 0 24px 58px rgba(29,52,40,.23);
+}
+.story-carousel-stage .home-story-card.is-before,
+.story-carousel-stage .home-story-card.is-after {
+    opacity: .72;
+    pointer-events: auto;
+    filter: saturate(.88) brightness(.98);
+    box-shadow: 0 12px 30px rgba(29,52,40,.12);
+}
+.story-carousel-stage .home-story-card.is-before {
+    transform: translate3d(-50%, -50%, -55px) translateX(-72%) scale(.78);
+}
+.story-carousel-stage .home-story-card.is-after {
+    transform: translate3d(-50%, -50%, -55px) translateX(72%) scale(.78);
+}
+.story-carousel-stage .home-story-card.is-hidden {
+    opacity: 0;
+    pointer-events: none;
+    transform: translate3d(-50%, -50%, -110px) translateX(var(--card-x, 145%)) scale(.60);
+}
+.story-carousel-arrow {
+    position: absolute;
+    z-index: 10;
+    top: 50%;
+    transform: translateY(-50%);
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border: 1px solid rgba(36,75,60,.2);
+    border-radius: 50%;
+    color: #FFFCF5;
+    background: #244B3C;
+    box-shadow: 0 6px 18px rgba(29,52,40,.2);
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: background .25s ease, transform .25s ease, box-shadow .25s ease;
+}
+.story-carousel-arrow:hover {
+    background: #A9793F;
+    transform: translateY(-50%) scale(1.1);
+    box-shadow: 0 9px 22px rgba(29,52,40,.24);
+}
+.story-carousel-arrow:focus-visible { outline: 3px solid #A9793F; outline-offset: 4px; }
+.story-carousel-prev { left: 0; }
+.story-carousel-next { right: 0; }
+@media (max-width: 700px) {
+    .story-carousel { width: calc(100% - 20px); min-height: 420px; }
+    .story-carousel-stage { height: 395px; }
+    .story-carousel-stage .home-story-card { width: min(72vw, 390px); min-height: 365px; padding: 22px 20px; }
+    .story-carousel-stage .home-story-image { width: calc(100% + 40px); height: 130px; flex-basis: 130px; margin: -22px -20px 17px; }
+    .story-carousel-stage .home-story-card.is-before { transform: translate3d(-50%, -50%, -55px) translateX(-55%) scale(.72); }
+    .story-carousel-stage .home-story-card.is-after { transform: translate3d(-50%, -50%, -55px) translateX(55%) scale(.72); }
+    .story-carousel-arrow { width: 40px; height: 40px; font-size: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    /* Keep the requested carousel movement smooth for autoplay and arrow clicks. */
+    .story-carousel-stage .home-story-card {
+        transition-duration: 1.5s;
+        transition-timing-function: cubic-bezier(.22, .75, .25, 1);
+    }
+}
+
+
+
+
+
+
 /* ========================================
-   STICKY NAVIGATION BAR
+   HOME STORIES — REMOVE TOP IMAGE GAP
 ======================================== */
 
-.header {
-    position: sticky;
+.story-carousel-stage .home-story-card {
+    padding-top: 0 !important;
+    overflow: hidden;
+}
+
+.story-carousel-stage .home-story-image-link {
+    display: block;
+    position: relative;
     top: 0;
-    left: 0;
+    width: calc(100% + 54px);
+    height: 220px;
+    flex: 0 0 220px;
+    margin: 0 -27px 18px !important;
+    padding: 0 !important;
+    overflow: hidden;
+    border: 0;
+    border-radius: 16px 16px 0 0;
+    background: transparent;
+    line-height: 0;
+    cursor: pointer;
+}
+
+.story-carousel-stage .home-story-image {
+    display: block;
     width: 100%;
-    z-index: 9999;
+    height: 100%;
+    min-height: 0;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    object-fit: cover;
+    object-position: center;
+}
 
-    background: linear-gradient(
-        110deg,
-        #183A2F,
-        #244B3C
-    );
+.story-carousel-stage .home-story-image-link:hover .home-story-image {
+    transform: scale(1.05);
+}
 
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+@media (max-width: 700px) {
+    .story-carousel-stage .home-story-card {
+        padding-top: 0 !important;
+    }
+
+    .story-carousel-stage .home-story-image-link {
+        width: calc(100% + 40px);
+        height: 175px;
+        flex-basis: 175px;
+        margin: 0 -20px 15px !important;
+    }
 }

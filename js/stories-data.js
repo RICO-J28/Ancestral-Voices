@@ -1,6 +1,7 @@
 window.AGSUR_STORIES = [
   {
     "id": "tale-of-kamanduan",
+    "image": "assets/images/stories/The Tale of Kamanduan.png",
     "title": "The Tale of Kamanduan",
     "category": "Epic",
     "location": "Adgawan / La Paz, Agusan del Sur",
@@ -59,6 +60,7 @@ window.AGSUR_STORIES = [
   },
   {
     "id": "to-mahaba-no-bubue-ni-igi",
+    "image": "assets/images/stories/Folktale Dreams_ Igi’s Journey Home.png",
     "title": "To Mahaba no Bubue ni Igi",
     "category": "Folktale",
     "location": "Loreto, Agusan del Sur",
@@ -88,6 +90,7 @@ window.AGSUR_STORIES = [
   },
   {
     "id": "legend-of-motong-falls",
+    "image": "assets/images/stories/The Legend of Motong Falls.png",
     "title": "The Legend of Motong Falls",
     "category": "Legend / Eco-legend",
     "location": "La Paz, Agusan del Sur",
