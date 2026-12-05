@@ -1,0 +1,385 @@
+
+/* ========================================
+   AGSUR: ANCESTRAL VOICES
+   RESPONSIVE STYLESHEET
+======================================== */
+
+/* ========================================
+   1. TABLETS AND SMALL LAPTOPS
+   Maximum width: 1024px
+======================================== */
+
+@media screen and (max-width: 1024px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .nav-container {
+        gap: 20px;
+    }
+
+    .nav-links {
+        gap: 16px;
+    }
+
+    .nav-links a {
+        font-size: 0.88rem;
+    }
+
+    .logo span {
+        font-size: 1.6rem;
+    }
+
+    .hero-content {
+        gap: 30px;
+    }
+
+    .hero-text h1 {
+        font-size: 2.4rem;
+    }
+
+    .hero-image img {
+        height: 350px;
+    }
+
+    .featured-grid,
+    .heritage-grid,
+    .objectives-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* ========================================
+   2. TABLETS
+   Maximum width: 768px
+======================================== */
+
+@media screen and (max-width: 768px) {
+
+    /* Header */
+
+    .nav-container {
+        position: relative;
+        min-height: 75px;
+        justify-content: space-between;
+    }
+
+    .menu-toggle {
+        display: block;
+        margin-left: auto;
+        flex-shrink: 0;
+    }
+
+    /* Mobile Navigation */
+
+    .nav-links {
+        display: none;
+
+        position: absolute;
+        top: 100%;
+        left: 0;
+
+        width: 100%;
+
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: flex-start;
+
+        gap: 0;
+        padding: 10px 20px;
+
+        background-color: var(--forest-green);
+
+        border-top: 1px solid rgba(233, 223, 201, 0.2);
+
+        z-index: 1000;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        display: flex;
+        width: 100%;
+        min-height: 48px;
+
+        justify-content: flex-start;
+
+        padding: 12px 5px;
+
+        border-bottom: 1px solid rgba(233, 223, 201, 0.15);
+
+        font-size: 1rem;
+    }
+
+    .nav-links a:last-child {
+        border-bottom: none;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+        color: var(--heritage-gold);
+        border-bottom-color: rgba(233, 223, 201, 0.15);
+    }
+
+    /* Hero */
+
+    .hero {
+        padding: 60px 0;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: 2.3rem;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image img {
+        height: 320px;
+    }
+
+    /* Sections */
+
+    .featured-grid,
+    .heritage-grid,
+    .objectives-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .mission-vision-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .content-section,
+    .heritage-section,
+    .objectives-section {
+        padding: 55px 0;
+    }
+
+    .page-hero {
+        padding: 60px 0;
+    }
+
+}
+
+
+/* ========================================
+   3. MOBILE DEVICES
+   Maximum width: 576px
+======================================== */
+
+@media screen and (max-width: 576px) {
+
+    .container {
+        width: 90%;
+    }
+
+    /* Header */
+
+    .nav-container {
+        min-height: 70px;
+    }
+
+    .logo span {
+        font-size: 1.5rem;
+    }
+
+    .logo small {
+        font-size: 0.68rem;
+    }
+
+    .menu-toggle {
+        font-size: 1.7rem;
+    }
+
+    /* Typography */
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.7rem;
+    }
+
+    h3 {
+        font-size: 1.2rem;
+    }
+
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+
+    .page-hero h1 {
+        font-size: 2.1rem;
+    }
+
+    /* Hero */
+
+    .hero {
+        padding: 50px 0;
+    }
+
+    .hero-image img {
+        height: 250px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    /* Grids */
+
+    .featured-grid,
+    .heritage-grid,
+    .objectives-grid,
+    .mission-vision-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Sections */
+
+    .introduction,
+    .featured-sections,
+    .mission-vision-section {
+        padding: 55px 0;
+    }
+
+    .content-section,
+    .heritage-section,
+    .objectives-section {
+        padding: 45px 0;
+    }
+
+    .page-hero {
+        padding: 50px 0;
+    }
+
+    /* Cards */
+
+    .info-card,
+    .featured-card-content {
+        padding: 22px;
+    }
+
+    /* Buttons */
+
+    .btn {
+        padding: 11px 20px;
+    }
+
+    /* Footer */
+
+    .footer {
+        padding: 22px 0;
+    }
+
+}
+
+
+/* ========================================
+   4. SMALL MOBILE DEVICES
+   Maximum width: 360px
+======================================== */
+
+@media screen and (max-width: 360px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .logo span {
+        font-size: 1.3rem;
+    }
+
+    .logo small {
+        font-size: 0.62rem;
+    }
+
+    .menu-toggle {
+        font-size: 1.5rem;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    .hero-text h1 {
+        font-size: 1.8rem;
+    }
+
+    .page-hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .nav-links {
+        padding: 8px 15px;
+    }
+
+    .nav-links a {
+        font-size: 0.92rem;
+    }
+
+    .hero-image img {
+        height: 210px;
+    }
+
+}
+
+
+/* ========================================
+   END OF RESPONSIVE STYLESHEET
+======================================== */
+
+
+/* AGSUR RESPONSIVE VISUAL REFRESH */
+@media screen and (max-width: 1024px) {
+    .nav-container { gap: 14px; }
+    .logo { min-width: 175px; }
+    .logo img { width: 185px; }
+    .nav-links { gap: 13px; }
+    .nav-links a { font-size: .84rem; }
+}
+@media screen and (max-width: 768px) {
+    .nav-container { min-height: 76px; }
+    .logo { min-width: 0; }
+    .logo img { width: 190px; max-height: 58px; }
+    .nav-links {
+        top: 100%;
+        border-radius: 0 0 14px 14px;
+        box-shadow: 0 14px 24px rgba(0,0,0,.2);
+    }
+    .nav-links a { min-height: 48px; }
+    .hero { padding: 58px 0 85px; }
+    .hero-content { gap: 32px; }
+    .hero-image img { height: 300px; }
+}
+@media screen and (max-width: 480px) {
+    .logo img { width: 165px; }
+    .hero-text h1 { font-size: 2.35rem; }
+    .hero-image img { height: 235px; }
+    .story-card-image { height: 170px; }
+    .story-actions { flex-direction: column; }
+    .story-action { width: 100%; }
+}

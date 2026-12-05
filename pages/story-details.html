@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Read and listen to stories from Agsur: Ancestral Voices.">
+
+    <title>Story Details | Agsur: Ancestral Voices</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/stories.css">
+    <link rel="icon" type="image/png" href="../assets/images/logo/agsur-logo.png">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+
+            <a href="../index.html" class="logo" aria-label="Agsur: Ancestral Voices home"><img src="../assets/images/logo/agsur-logo.png" alt="Agsur: Ancestral Voices"></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="../index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="heritage.html">Our Heritage</a>
+                <a href="stories.html" class="active">Stories</a>
+                <a href="oral-history.html">Oral History</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Page Heading -->
+        <section class="page-hero">
+            <div class="container">
+                <p class="section-subtitle">Agsur Story Collection</p>
+                <h1 id="storyTitle">Story Collection</h1>
+                <p>Read the story or listen to its audio recording.</p>
+            </div>
+        </section>
+
+        <!-- Story Navigation -->
+        <section class="content-section">
+            <div class="container">
+
+                <a href="stories.html" class="back-to-stories">
+                    &larr; Back to Stories
+                </a>
+
+                <!-- Written Story -->
+                <article class="story-detail-content" id="storyText">
+
+                    <div class="section-heading">
+                        <p class="section-subtitle">Written Version</p>
+                        <h2 id="writtenStoryTitle">About This Story</h2>
+                    </div>
+
+                    <p>
+                        The written version of this story has not yet been
+                        provided. This section will contain a community-approved
+                        narrative once the appropriate story and permission
+                        have been obtained.
+                    </p>
+
+                    <p>
+                        The purpose of this section is to make traditional
+                        narratives accessible to readers while respecting
+                        their cultural origins and the people who preserve
+                        them.
+                    </p>
+
+                </article>
+
+                <!-- Audio Story -->
+                <section class="story-audio-section" id="storyAudio">
+
+                    <div class="section-heading">
+                        <p class="section-subtitle">Audio Version</p>
+                        <h2>Listen to the Story</h2>
+                    </div>
+
+                    <div class="audio-player-container">
+
+                        <div class="audio-information">
+                            <h3 id="audioStoryTitle">Story Audio Recording</h3>
+
+                            <p>
+                                The audio recording for this story is not
+                                currently available.
+                            </p>
+
+                            <p class="audio-notice">
+                                An authorized recording will be added here
+                                when it becomes available.
+                            </p>
+                        </div>
+
+                        <!--
+                        Add an authorized audio recording when available.
+
+                        Example:
+
+                        <audio controls preload="none">
+                            <source
+                                src="../assets/audio/story-name.mp3"
+                                type="audio/mpeg"
+                            >
+                            Your browser does not support audio playback.
+                        </audio>
+                        -->
+
+                    </div>
+
+                </section>
+
+                <!-- Cultural Notice -->
+                <section class="content-section">
+
+                    <div class="section-heading">
+                        <p class="section-subtitle">Cultural Respect</p>
+                        <h2>Preserving the Original Voice</h2>
+                    </div>
+
+                    <p>
+                        Stories and recordings should only be published
+                        with appropriate permission and acknowledgment.
+                        Cultural knowledge that is private or restricted
+                        should not be shared without authorization.
+                    </p>
+
+                </section>
+
+                <div class="story-detail-footer">
+                    <a href="stories.html" class="btn btn-primary">
+                        Return to Stories
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>
+                &copy; <span id="copyrightYear"></span>
+                Agsur: Ancestral Voices.
+                Preserving Stories, Honoring Heritage.
+            </p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+
+    <script>
+        // Get the selected story from the URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const selectedStory = urlParams.get("story");
+
+        // Available story titles
+        const storyTitles = {
+            "collection-01": "Story Collection 1",
+            "collection-02": "Story Collection 2",
+            "collection-03": "Story Collection 3",
+            "collection-04": "Story Collection 4",
+            "collection-05": "Story Collection 5",
+            "collection-06": "Story Collection 6"
+        };
+
+        // Display the selected story title
+        const currentTitle =
+            storyTitles[selectedStory] || "Story Collection";
+
+        document.getElementById("storyTitle").textContent = currentTitle;
+        document.getElementById("writtenStoryTitle").textContent = currentTitle;
+        document.getElementById("audioStoryTitle").textContent =
+            currentTitle + " - Audio Recording";
+    </script>
+
+</body>
+</html>

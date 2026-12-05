@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore written stories and available audio recordings in Agsur: Ancestral Voices.">
+
+    <title>Stories | Agsur: Ancestral Voices</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/stories.css">
+    <link rel="icon" type="image/png" href="../assets/images/logo/agsur-logo.png">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+
+            <a href="../index.html" class="logo" aria-label="Agsur: Ancestral Voices home"><img src="../assets/images/logo/agsur-logo.png" alt="Agsur: Ancestral Voices"></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="../index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="heritage.html">Our Heritage</a>
+                <a href="stories.html" class="active">Stories</a>
+                <a href="oral-history.html">Oral History</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Page Hero -->
+        <section class="page-hero">
+            <div class="container">
+                <p class="section-subtitle">Discover Our Narratives</p>
+                <h1>Stories of Our Heritage</h1>
+                <p>
+                    Explore traditional narratives and community stories
+                    through reading or listening to available recordings.
+                </p>
+            </div>
+        </section>
+
+        <!-- Stories Introduction -->
+        <section class="content-section">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-subtitle">Our Collection</p>
+                    <h2>Explore the Stories</h2>
+                </div>
+
+                <p>
+                    Stories help preserve knowledge, memories, and cultural
+                    identity. Browse the collection and choose whether to
+                    read a story or listen to its audio recording when
+                    an authorized recording is available.
+                </p>
+            </div>
+        </section>
+
+        <!-- Search and Filter -->
+        <section class="stories-library">
+            <div class="container">
+
+                <div class="stories-controls">
+
+                    <input
+                        type="search"
+                        id="storySearch"
+                        placeholder="Search stories..."
+                        aria-label="Search stories"
+                    >
+
+                    <select id="categoryFilter" aria-label="Filter stories by category">
+                        <option value="all">All Categories</option>
+                        <option value="folktale">Folktales</option>
+                        <option value="legend">Legends</option>
+                        <option value="oral-history">Oral History</option>
+                        <option value="nature">Nature</option>
+                        <option value="community">Community</option>
+                        <option value="tradition">Traditions</option>
+                    </select>
+
+                </div>
+
+                <p class="story-count">
+                    Stories found: <span id="storyCount">6</span>
+                </p>
+
+                <!-- Story Cards -->
+                <div class="stories-grid" id="storyGrid">
+
+                    <article class="story-card" data-category="folktale" data-searchable><img class="story-card-image" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=80" alt="Temporary nature image for this story collection" loading="lazy">
+                        
+                        <div class="story-card-content">
+                            <span class="story-category">Folktale</span>
+                            <h3>Story Collection 1</h3>
+                            <p>
+                                A placeholder for a community-approved
+                                traditional folktale.
+                            </p>
+
+                            <div class="story-actions">
+                                <a href="story-details.html?story=collection-01#storyText"
+                                   class="story-action read-action">
+                                    Read Story
+                                </a>
+
+                                <a href="story-details.html?story=collection-01#storyAudio"
+                                   class="story-action listen-action">
+                                    ♫ Listen to Audio
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="story-card" data-category="legend" data-searchable><img class="story-card-image" src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=900&q=80" alt="Temporary nature image for this story collection" loading="lazy">
+                        
+                        <div class="story-card-content">
+                            <span class="story-category">Legend</span>
+                            <h3>Story Collection 2</h3>
+                            <p>
+                                A placeholder for a verified community
+                                legend.
+                            </p>
+
+                            <div class="story-actions">
+                                <a href="story-details.html?story=collection-02#storyText"
+                                   class="story-action read-action">
+                                    Read Story
+                                </a>
+
+                                <a href="story-details.html?story=collection-02#storyAudio"
+                                   class="story-action listen-action">
+                                    ♫ Listen to Audio
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="story-card" data-category="oral-history" data-searchable><img class="story-card-image" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Temporary nature image for this story collection" loading="lazy">
+                        
+                        <div class="story-card-content">
+                            <span class="story-category">Oral History</span>
+                            <h3>Story Collection 3</h3>
+                            <p>
+                                A placeholder for an approved oral history
+                                shared by a community member.
+                            </p>
+
+                            <div class="story-actions">
+                                <a href="story-details.html?story=collection-03#storyText"
+                                   class="story-action read-action">
+                                    Read Story
+                                </a>
+
+                                <a href="story-details.html?story=collection-03#storyAudio"
+                                   class="story-action listen-action">
+                                    ♫ Listen to Audio
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="story-card" data-category="nature" data-searchable><img class="story-card-image" src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=80" alt="Temporary nature image for this story collection" loading="lazy">
+                        
+                        <div class="story-card-content">
+                            <span class="story-category">Nature</span>
+                            <h3>Story Collection 4</h3>
+                            <p>
+                                A placeholder for a story about the
+                                community's relationship with nature.
+                            </p>
+
+                            <div class="story-actions">
+                                <a href="story-details.html?story=collection-04#storyText"
+                                   class="story-action read-action">
+                                    Read Story
+                                </a>
+
+                                <a href="story-details.html?story=collection-04#storyAudio"
+                                   class="story-action listen-action">
+                                    ♫ Listen to Audio
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="story-card" data-category="community" data-searchable><img class="story-card-image" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80" alt="Temporary nature image for this story collection" loading="lazy">
+                        
+                        <div class="story-card-content">
+                            <span class="story-category">Community</span>
+                            <h3>Story Collection 5</h3>
+                            <p>
+                                A placeholder for a community-approved
+                                account or shared experience.
+                            </p>
+
+                            <div class="story-actions">
+                                <a href="story-details.html?story=collection-05#storyText"
+                                   class="story-action read-action">
+                                    Read Story
+                                </a>
+
+                                <a href="story-details.html?story=collection-05#storyAudio"
+                                   class="story-action listen-action">
+                                    ♫ Listen to Audio
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="story-card" data-category="tradition" data-searchable><img class="story-card-image" src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=900&q=80" alt="Temporary nature image for this story collection" loading="lazy">
+                        
+                        <div class="story-card-content">
+                            <span class="story-category">Tradition</span>
+                            <h3>Story Collection 6</h3>
+                            <p>
+                                A placeholder for a verified story about
+                                cultural traditions.
+                            </p>
+
+                            <div class="story-actions">
+                                <a href="story-details.html?story=collection-06#storyText"
+                                   class="story-action read-action">
+                                    Read Story
+                                </a>
+
+                                <a href="story-details.html?story=collection-06#storyAudio"
+                                   class="story-action listen-action">
+                                    ♫ Listen to Audio
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+                <!-- No Results -->
+                <div id="noResults" class="no-results" hidden>
+                    <h3>No Stories Found</h3>
+                    <p>Try searching with another keyword or category.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Cultural Respect Notice -->
+        <section class="content-section">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-subtitle">Cultural Preservation</p>
+                    <h2>Stories Shared with Respect</h2>
+                </div>
+
+                <p>
+                    Traditional stories and oral accounts should be shared
+                    with appropriate permission, attribution, and respect
+                    for the communities and knowledge holders who preserve
+                    them.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>
+                &copy; <span id="copyrightYear"></span>
+                Agsur: Ancestral Voices.
+                Preserving Stories, Honoring Heritage.
+            </p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/stories.js"></script>
+    <script src="../js/search.js"></script>
+
+</body>
+</html>
