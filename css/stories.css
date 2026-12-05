@@ -731,7 +731,6 @@
     white-space: normal;
     overflow-wrap: break-word;
     word-break: normal;
-    -webkit-line-clamp: unset;
     -webkit-box-orient: initial;
     line-height: 1.4;
 }
