@@ -1,0 +1,408 @@
+/* ========================================
+   ABOUT PAGE — AGSUR: ANCESTRAL VOICES
+   Page-specific styles only
+======================================== */
+
+.about-page {
+    overflow: hidden;
+}
+
+.about-hero {
+    min-height: 440px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    isolation: isolate;
+    color: #F7F1E5;
+    background: url("../assets/images/about/manobo-community-hero.jpg") center 38% / cover no-repeat;
+}
+
+.about-hero-shade {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(90deg, rgba(13, 37, 30, .91) 0%, rgba(20, 51, 40, .76) 52%, rgba(20, 51, 40, .34) 100%);
+}
+
+.about-hero-content {
+    padding-top: 85px;
+    padding-bottom: 85px;
+}
+
+.about-eyebrow,
+.about-kicker {
+    color: #D9AC62;
+    font-size: .76rem;
+    font-weight: 800;
+    letter-spacing: .17em;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+
+.about-hero h1 {
+    max-width: 760px;
+    margin: 17px 0 18px;
+    color: #FFF9EE;
+    font-size: clamp(2.5rem, 5.2vw, 4.4rem);
+    letter-spacing: -.035em;
+    line-height: 1.08;
+}
+
+.about-hero-description {
+    max-width: 650px;
+    margin-bottom: 27px;
+    color: rgba(255, 249, 238, .9);
+    font-size: 1.08rem;
+    line-height: 1.8;
+}
+
+.about-hero-link,
+.about-text-link,
+.about-respect-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 750;
+}
+
+.about-hero-link {
+    padding: 12px 19px;
+    border: 1px solid rgba(255, 249, 238, .72);
+    border-radius: 999px;
+    color: #FFF9EE;
+    transition: background .2s ease, color .2s ease;
+}
+
+.about-hero-link:hover {
+    background: #F0BD56;
+    border-color: #F0BD56;
+    color: #183B2F;
+}
+
+.about-intro {
+    padding: 90px 0;
+    background: #F8F4EC;
+}
+
+.about-intro-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.02fr) minmax(0, .98fr);
+    align-items: center;
+    gap: clamp(38px, 7vw, 86px);
+}
+
+.about-photo-wrap {
+    position: relative;
+    padding: 0 0 26px 26px;
+}
+
+.about-photo-wrap::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 76%;
+    height: 72%;
+    border-radius: 18px;
+    background: #D9C7A8;
+}
+
+.about-photo-wrap img {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 18px;
+    box-shadow: 0 20px 45px rgba(35, 49, 40, .16);
+}
+
+.about-photo-caption {
+    position: absolute;
+    z-index: 2;
+    right: -12px;
+    bottom: 8px;
+    max-width: 250px;
+    padding: 13px 17px;
+    border-radius: 10px;
+    background: #244B3C;
+    color: #F8F1E4;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: .98rem;
+    line-height: 1.45;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, .16);
+}
+
+.about-copy .about-kicker {
+    margin-bottom: 10px;
+}
+
+.about-copy h2,
+.about-section-heading h2 {
+    margin-bottom: 18px;
+    color: #244B3C;
+    font-size: clamp(2rem, 3.5vw, 2.8rem);
+    letter-spacing: -.025em;
+}
+
+.about-copy p:not(.about-kicker) {
+    color: #5F5A50;
+    line-height: 1.9;
+}
+
+.about-text-link {
+    margin-top: 8px;
+    color: #936323;
+}
+
+.about-text-link:hover,
+.about-respect-link:hover {
+    color: #D9AC62;
+}
+
+.about-mission-section {
+    padding: 84px 0;
+    background: #EEE5D5;
+}
+
+.about-section-heading {
+    max-width: 720px;
+    margin: 0 auto 42px;
+    text-align: center;
+}
+
+.about-section-heading .about-kicker {
+    margin-bottom: 9px;
+}
+
+.about-section-heading h2 {
+    margin-bottom: 10px;
+}
+
+.about-section-heading > p:last-child {
+    margin-bottom: 0;
+    color: #6B6258;
+}
+
+.about-mv-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.about-mv-card {
+    position: relative;
+    min-height: 275px;
+    padding: 36px;
+    overflow: hidden;
+    border: 1px solid rgba(169, 121, 63, .22);
+    border-radius: 18px;
+    background: #FFFCF5;
+    box-shadow: 0 12px 30px rgba(38, 53, 46, .06);
+}
+
+.about-card-number {
+    position: absolute;
+    top: 13px;
+    right: 24px;
+    color: rgba(36, 75, 60, .08);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 5.5rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.about-card-label {
+    position: relative;
+    margin-bottom: 9px;
+    color: #A9793F;
+    font-size: .75rem;
+    font-weight: 800;
+    letter-spacing: .15em;
+    text-transform: uppercase;
+}
+
+.about-mv-card h3 {
+    position: relative;
+    margin-bottom: 13px;
+    color: #244B3C;
+    font-size: 1.65rem;
+}
+
+.about-mv-card > p:last-child {
+    position: relative;
+    max-width: 490px;
+    margin-bottom: 0;
+    color: #625C52;
+    line-height: 1.85;
+}
+
+.about-objectives-section {
+    padding: 86px 0 94px;
+    background: #F8F4EC;
+}
+
+.about-objectives-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.about-objective-card {
+    padding: 30px 27px;
+    border: 1px solid #E1D5C2;
+    border-radius: 16px;
+    background: #FFFCF6;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.about-objective-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 32px rgba(38, 53, 46, .1);
+}
+
+.about-objective-icon {
+    display: inline-grid;
+    width: 48px;
+    height: 48px;
+    margin-bottom: 23px;
+    place-items: center;
+    border-radius: 50%;
+    background: #E9DFC9;
+    color: #244B3C;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1rem;
+    font-weight: 800;
+}
+
+.about-objective-card h3 {
+    margin-bottom: 10px;
+    color: #244B3C;
+    font-size: 1.3rem;
+}
+
+.about-objective-card p {
+    margin-bottom: 0;
+    color: #686156;
+    line-height: 1.8;
+}
+
+.about-respect-section {
+    padding: 70px 0;
+    background: linear-gradient(115deg, #173B30, #244B3C);
+}
+
+.about-respect-inner {
+    display: grid;
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    align-items: center;
+    gap: 60px;
+}
+
+.about-respect-inner h2 {
+    max-width: 470px;
+    margin-top: 12px;
+    color: #FFF8EA;
+    font-size: clamp(2rem, 3.6vw, 2.9rem);
+    line-height: 1.15;
+}
+
+.about-respect-copy p {
+    margin-bottom: 20px;
+    color: rgba(255, 248, 234, .86);
+    line-height: 1.9;
+}
+
+.about-respect-link {
+    color: #F0BD56;
+}
+
+@media (max-width: 900px) {
+    .about-intro-grid {
+        gap: 42px;
+    }
+
+    .about-photo-wrap img {
+        height: 340px;
+    }
+
+    .about-objectives-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .about-objective-card:last-child {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 650px) {
+    .about-hero {
+        min-height: 470px;
+        background-position: 52% center;
+    }
+
+    .about-hero-shade {
+        background: linear-gradient(90deg, rgba(13, 37, 30, .9), rgba(20, 51, 40, .68));
+    }
+
+    .about-hero-content {
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+    .about-hero h1 {
+        font-size: clamp(2.35rem, 10vw, 3.2rem);
+    }
+
+    .about-hero-description {
+        font-size: 1rem;
+    }
+
+    .about-intro,
+    .about-mission-section,
+    .about-objectives-section {
+        padding: 60px 0;
+    }
+
+    .about-intro-grid,
+    .about-mv-grid,
+    .about-respect-inner {
+        grid-template-columns: 1fr;
+    }
+
+    .about-photo-wrap {
+        margin-right: 10px;
+    }
+
+    .about-photo-wrap img {
+        height: 300px;
+    }
+
+    .about-photo-caption {
+        right: -10px;
+        max-width: 215px;
+        font-size: .88rem;
+    }
+
+    .about-mv-card {
+        min-height: 0;
+        padding: 29px 25px;
+    }
+
+    .about-objectives-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-objective-card:last-child {
+        grid-column: auto;
+    }
+
+    .about-respect-section {
+        padding: 58px 0;
+    }
+
+    .about-respect-inner {
+        gap: 20px;
+    }
+}

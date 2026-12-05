@@ -1,0 +1,63 @@
+/* Oral History page — Agsur: Ancestral Voices */
+.oral-history-page {
+    --oral-green: #244B3C;
+    --oral-cream: #E9DFC9;
+    --oral-gold: #A9793F;
+}
+.oral-hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    isolation: isolate;
+    color: #fff;
+    background:
+        linear-gradient(90deg, rgba(15, 38, 30, .88), rgba(20, 49, 38, .55) 58%, rgba(20, 49, 38, .24)),
+        url("../assets/images/oral-history/community-gathering.webp") center 42% / cover no-repeat;
+}
+.oral-hero-overlay { position:absolute; inset:0; background:linear-gradient(0deg,rgba(18,44,34,.28),transparent 55%); z-index:-1; }
+.oral-hero-content { position:relative; padding-top:90px; padding-bottom:90px; max-width:1180px; }
+.oral-hero .section-subtitle, .oral-cta .section-subtitle { color:#e5c18a; letter-spacing:.16em; text-transform:uppercase; font-weight:700; }
+.oral-hero h1 { max-width:780px; color:#fff; font-size:clamp(2.7rem,6vw,5.2rem); line-height:1.04; margin:18px 0; }
+.oral-hero-content > p:not(.section-subtitle) { max-width:650px; color:rgba(255,255,255,.9); font-size:1.12rem; line-height:1.8; margin-bottom:28px; }
+.oral-intro { padding-top:90px; padding-bottom:90px; }
+.oral-split { display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:58px; }
+.oral-copy h2, .section-heading h2, .oral-cta h2 { color:var(--oral-green); font-size:clamp(2rem,4vw,3rem); line-height:1.15; margin:12px 0 20px; }
+.oral-copy p:not(.section-subtitle) { color:#53635a; line-height:1.85; margin:0 0 16px; }
+.oral-feature-photo { margin:0; }
+.oral-feature-photo img { width:100%; height:420px; object-fit:cover; display:block; border-radius:18px; box-shadow:0 18px 42px rgba(25,54,42,.15); }
+.oral-feature-photo figcaption, .oral-archive figcaption { color:#68766d; font-size:.82rem; margin-top:10px; }
+.oral-importance { background:#f3eee3; padding:88px 0; }
+.oral-importance .section-heading, .oral-archive .section-heading, .oral-process .section-heading { text-align:center; max-width:760px; margin:0 auto 42px; }
+.oral-importance .section-heading > p:last-child, .oral-archive .section-heading > p:last-child { color:#5c6a61; line-height:1.75; }
+.oral-value-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; }
+.oral-value-card { background:#fffdf8; padding:28px 24px; border:1px solid rgba(36,75,60,.1); border-radius:14px; }
+.oral-value-card span, .oral-process-grid span { color:var(--oral-gold); font-weight:800; letter-spacing:.12em; }
+.oral-value-card h3, .oral-process-grid h3 { color:var(--oral-green); margin:18px 0 10px; font-size:1.18rem; }
+.oral-value-card p, .oral-process-grid p { color:#5d6a62; line-height:1.7; margin:0; }
+.oral-documentation { padding-top:90px; padding-bottom:90px; }
+.oral-split-reverse { grid-template-columns:1fr 1fr; }
+.oral-archive { padding:88px 0; background:#f3eee3; }
+.oral-archive-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+.oral-archive-grid figure { margin:0; padding:14px; background:#fffdf8; border-radius:14px; box-shadow:0 12px 30px rgba(25,54,42,.08); }
+.oral-archive-grid img { width:100%; height:300px; display:block; object-fit:cover; filter:grayscale(100%); border-radius:8px; }
+.oral-note { text-align:center; color:#68766d; font-size:.9rem; line-height:1.65; max-width:760px; margin:24px auto 0; }
+.oral-process { padding:88px 0; }
+.oral-process-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+.oral-process-grid article { padding:28px; border-left:3px solid var(--oral-gold); background:#f8f5ed; border-radius:0 12px 12px 0; }
+.oral-cta { padding:78px 20px; text-align:center; background:var(--oral-green); color:#fff; }
+.oral-cta h2 { color:#fff; }
+.oral-cta p:not(.section-subtitle) { color:rgba(255,255,255,.86); max-width:690px; margin:0 auto 25px; line-height:1.8; }
+.oral-cta .btn { display:inline-block; }
+@media (max-width: 900px) {
+    .oral-value-grid { grid-template-columns:repeat(2,1fr); }
+    .oral-split, .oral-split-reverse { gap:34px; }
+}
+@media (max-width: 640px) {
+    .oral-hero { min-height:510px; background-position:58% center; }
+    .oral-hero-content { padding-top:72px; padding-bottom:72px; }
+    .oral-intro, .oral-documentation, .oral-importance, .oral-archive, .oral-process { padding-top:62px; padding-bottom:62px; }
+    .oral-split, .oral-split-reverse, .oral-archive-grid, .oral-process-grid, .oral-value-grid { grid-template-columns:1fr; }
+    .oral-feature-photo img { height:300px; }
+    .oral-archive-grid img { height:240px; }
+}

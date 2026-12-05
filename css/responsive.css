@@ -383,3 +383,43 @@
     .story-actions { flex-direction: column; }
     .story-action { width: 100%; }
 }
+
+
+/* HOMEPAGE BACKGROUND HERO — RESPONSIVE */
+@media screen and (max-width: 768px) {
+    .hero {
+        min-height: 560px;
+        padding: 82px 0;
+        background-position: 54% center;
+        background-image:
+            linear-gradient(90deg, rgba(13, 34, 27, 0.70), rgba(13, 34, 27, 0.48)),
+            url("../assets/images/background/manobo-community-hero.jpg");
+    }
+
+    .hero-content {
+        display: flex;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .hero-text {
+        max-width: 650px;
+        margin: 0 auto;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .hero {
+        min-height: 530px;
+        padding: 72px 0;
+        background-position: 52% center;
+    }
+
+    .hero-text h1 {
+        font-size: clamp(2.15rem, 10vw, 2.8rem);
+    }
+
+    .hero-buttons {
+        align-items: center;
+    }
+}
