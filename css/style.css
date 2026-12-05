@@ -926,3 +926,24 @@ input, select, textarea {
 .hero-subtitle {
     color: #F2C66F;
 }
+
+
+/* ========================================
+   STICKY NAVIGATION BAR
+======================================== */
+
+.header {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+
+    background: linear-gradient(
+        110deg,
+        #183A2F,
+        #244B3C
+    );
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
