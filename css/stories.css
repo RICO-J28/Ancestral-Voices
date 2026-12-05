@@ -628,3 +628,30 @@
         transition: opacity 250ms ease;
     }
 }
+
+
+/* AUDIO PLAYER — STORY RECORDINGS */
+.story-audio-section {
+    border-radius: 12px;
+    margin-top: 28px;
+}
+.audio-player-container {
+    align-items: stretch;
+    border-radius: 8px;
+}
+.audio-information {
+    width: 100%;
+    min-width: 0;
+}
+.audio-information p {
+    margin-bottom: 8px;
+}
+.audio-information .story-audio-player {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin-top: 18px;
+}
+.audio-fallback {
+    margin-top: 10px;
+}
