@@ -40,112 +40,58 @@
 
     <main>
 
-        <!-- Page Heading -->
         <section class="page-hero">
             <div class="container">
-                <p class="section-subtitle">Agsur Story Collection</p>
-                <h1 id="storyTitle">Story Collection</h1>
-                <p>Read the story or listen to its audio recording.</p>
+                <p class="section-subtitle" id="storyCategory">Agsur Story Collection</p>
+                <h1 id="storyTitle">Story Details</h1>
+                <p id="storyLocation">Explore a documented Manobo narrative.</p>
             </div>
         </section>
 
-        <!-- Story Navigation -->
-        <section class="content-section">
+        <section class="content-section story-detail-page">
             <div class="container">
-
-                <a href="stories.html" class="back-to-stories">
-                    &larr; Back to Stories
-                </a>
-
-                <!-- Written Story -->
+                <a href="stories.html" class="back-to-stories">&larr; Back to Stories</a>
                 <article class="story-detail-content" id="storyText">
-
                     <div class="section-heading">
                         <p class="section-subtitle">Written Version</p>
-                        <h2 id="writtenStoryTitle">About This Story</h2>
+                        <h2 id="writtenStoryTitle">Story title</h2>
                     </div>
-
-                    <p>
-                        The written version of this story has not yet been
-                        provided. This section will contain a community-approved
-                        narrative once the appropriate story and permission
-                        have been obtained.
-                    </p>
-
-                    <p>
-                        The purpose of this section is to make traditional
-                        narratives accessible to readers while respecting
-                        their cultural origins and the people who preserve
-                        them.
-                    </p>
-
+                    <div id="storyNarrative" class="story-text"></div>
+                    <section class="story-moral" id="storyMoralSection">
+                        <h3>Story takeaway</h3>
+                        <p id="storyMoral"></p>
+                        <p class="moral-note" id="storyMoralNote"></p>
+                    </section>
+                    <section class="story-source" id="storyReferences">
+                        <h3>References and source notes</h3>
+                        <ol id="referenceList"></ol>
+                    </section>
                 </article>
 
-                <!-- Audio Story -->
                 <section class="story-audio-section" id="storyAudio">
-
                     <div class="section-heading">
                         <p class="section-subtitle">Audio Version</p>
                         <h2>Listen to the Story</h2>
                     </div>
-
                     <div class="audio-player-container">
-
                         <div class="audio-information">
-                            <h3 id="audioStoryTitle">Story Audio Recording</h3>
-
-                            <p>
-                                The audio recording for this story is not
-                                currently available.
-                            </p>
-
-                            <p class="audio-notice">
-                                An authorized recording will be added here
-                                when it becomes available.
-                            </p>
+                            <h3 id="audioStoryTitle">Audio recording not yet available</h3>
+                            <p>No authorized audio recording has been added for this story yet.</p>
+                            <p class="audio-notice">An audio recording can be added when it is available and permission to publish it has been obtained.</p>
                         </div>
-
-                        <!--
-                        Add an authorized audio recording when available.
-
-                        Example:
-
-                        <audio controls preload="none">
-                            <source
-                                src="../assets/audio/story-name.mp3"
-                                type="audio/mpeg"
-                            >
-                            Your browser does not support audio playback.
-                        </audio>
-                        -->
-
                     </div>
-
                 </section>
 
-                <!-- Cultural Notice -->
-                <section class="content-section">
-
+                <section class="content-section cultural-notice">
                     <div class="section-heading">
                         <p class="section-subtitle">Cultural Respect</p>
                         <h2>Preserving the Original Voice</h2>
                     </div>
-
-                    <p>
-                        Stories and recordings should only be published
-                        with appropriate permission and acknowledgment.
-                        Cultural knowledge that is private or restricted
-                        should not be shared without authorization.
-                    </p>
-
+                    <p>This digital presentation is based on the source materials listed above. Story wording, translations, cultural interpretations, and permission to republish should be reviewed with appropriate Manobo knowledge holders before public release.</p>
                 </section>
-
                 <div class="story-detail-footer">
-                    <a href="stories.html" class="btn btn-primary">
-                        Return to Stories
-                    </a>
+                    <a href="stories.html" class="btn btn-primary">Return to Stories</a>
                 </div>
-
             </div>
         </section>
 
@@ -164,30 +110,8 @@
 
     <script src="../js/main.js"></script>
 
-    <script>
-        // Get the selected story from the URL
-        const urlParams = new URLSearchParams(window.location.search);
-        const selectedStory = urlParams.get("story");
-
-        // Available story titles
-        const storyTitles = {
-            "collection-01": "Story Collection 1",
-            "collection-02": "Story Collection 2",
-            "collection-03": "Story Collection 3",
-            "collection-04": "Story Collection 4",
-            "collection-05": "Story Collection 5",
-            "collection-06": "Story Collection 6"
-        };
-
-        // Display the selected story title
-        const currentTitle =
-            storyTitles[selectedStory] || "Story Collection";
-
-        document.getElementById("storyTitle").textContent = currentTitle;
-        document.getElementById("writtenStoryTitle").textContent = currentTitle;
-        document.getElementById("audioStoryTitle").textContent =
-            currentTitle + " - Audio Recording";
-    </script>
+    <script src="../js/stories-data.js"></script>
+    <script src="../js/story-details.js"></script>
 
 </body>
 </html>

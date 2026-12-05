@@ -85,142 +85,19 @@
                         <option value="all">All Categories</option>
                         <option value="folktale">Folktales</option>
                         <option value="legend">Legends</option>
-                        <option value="nature">Epics</option>
-                        <option value="community">Myths</option>
-                        <option value="tradition">Fables</option>
+                        <option value="epic">Epics</option>
+                        <option value="myth">Myths</option>
+                        <option value="fable">Fables</option>
                     </select>
 
                 </div>
 
                 <p class="story-count">
-                    Stories found: <span id="storyCount">5</span>
+                    Stories found: <span id="storyCount">3</span>
                 </p>
 
                 <!-- Story Cards -->
-                <div class="stories-grid" id="storyGrid">
-
-                    <article class="story-card" data-category="folktale" data-searchable><img class="story-card-image" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=80" alt="Temporary nature image for this story collection" loading="lazy">
-                        
-                        <div class="story-card-content">
-                            <span class="story-category">Folktale</span>
-                            <h3>Story Collection 1</h3>
-                            <p>
-                                A placeholder for a community-approved
-                                traditional folktale.
-                            </p>
-
-                            <div class="story-actions">
-                                <a href="story-details.html?story=collection-01#storyText"
-                                   class="story-action read-action">
-                                    Read Story
-                                </a>
-
-                                <a href="story-details.html?story=collection-01#storyAudio"
-                                   class="story-action listen-action">
-                                    ♫ Listen to Audio
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="story-card" data-category="legend" data-searchable><img class="story-card-image" src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=900&q=80" alt="Temporary nature image for this story collection" loading="lazy">
-                        
-                        <div class="story-card-content">
-                            <span class="story-category">Legend</span>
-                            <h3>Story Collection 2</h3>
-                            <p>
-                                A placeholder for a verified community
-                                legend.
-                            </p>
-
-                            <div class="story-actions">
-                                <a href="story-details.html?story=collection-02#storyText"
-                                   class="story-action read-action">
-                                    Read Story
-                                </a>
-
-                                <a href="story-details.html?story=collection-02#storyAudio"
-                                   class="story-action listen-action">
-                                    ♫ Listen to Audio
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-
-                    
-                    <article class="story-card" data-category="nature" data-searchable><img class="story-card-image" src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=80" alt="Temporary nature image for this story collection" loading="lazy">
-                        
-                        <div class="story-card-content">
-                            <span class="story-category">Epics</span>
-                            <h3>Story Collection 3</h3>
-                            <p>
-                                A placeholder for a story about the
-                                community's relationship with nature.
-                            </p>
-
-                            <div class="story-actions">
-                                <a href="story-details.html?story=collection-04#storyText"
-                                   class="story-action read-action">
-                                    Read Story
-                                </a>
-
-                                <a href="story-details.html?story=collection-04#storyAudio"
-                                   class="story-action listen-action">
-                                    ♫ Listen to Audio
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="story-card" data-category="community" data-searchable><img class="story-card-image" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80" alt="Temporary nature image for this story collection" loading="lazy">
-                        
-                        <div class="story-card-content">
-                            <span class="story-category">Myths</span>
-                            <h3>Story Collection 4</h3>
-                            <p>
-                                A placeholder for a community-approved
-                                account or shared experience.
-                            </p>
-
-                            <div class="story-actions">
-                                <a href="story-details.html?story=collection-05#storyText"
-                                   class="story-action read-action">
-                                    Read Story
-                                </a>
-
-                                <a href="story-details.html?story=collection-05#storyAudio"
-                                   class="story-action listen-action">
-                                    ♫ Listen to Audio
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="story-card" data-category="tradition" data-searchable><img class="story-card-image" src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=900&q=80" alt="Temporary nature image for this story collection" loading="lazy">
-                        
-                        <div class="story-card-content">
-                            <span class="story-category">Fable</span>
-                            <h3>Story Collection 5</h3>
-                            <p>
-                                A placeholder for a verified story about
-                                cultural .
-                            </p>
-
-                            <div class="story-actions">
-                                <a href="story-details.html?story=collection-06#storyText"
-                                   class="story-action read-action">
-                                    Read Story
-                                </a>
-
-                                <a href="story-details.html?story=collection-06#storyAudio"
-                                   class="story-action listen-action">
-                                    ♫ Listen to Audio
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-
-                </div>
+                <div class="stories-grid" id="storyGrid" aria-live="polite"></div>
 
                 <!-- No Results -->
                 <div id="noResults" class="no-results" hidden>
@@ -262,6 +139,7 @@
     </footer>
 
     <script src="../js/main.js"></script>
+    <script src="../js/stories-data.js"></script>
     <script src="../js/stories.js"></script>
     <script src="../js/search.js"></script>
 
