@@ -1270,3 +1270,54 @@ input, select, textarea {
 
 }
 
+
+/* ========================================
+   FINAL MOBILE SPACING FIX
+   HOMEPAGE STORIES CAROUSEL
+======================================== */
+
+@media screen and (max-width: 700px) {
+
+    /* Give the heading and description more room */
+    .recent-stories .section-heading {
+        margin-bottom: 48px !important;
+        padding: 0 18px;
+    }
+
+    .recent-stories .section-heading h2 {
+        margin-bottom: 12px;
+    }
+
+    .recent-stories .section-heading > p:last-child {
+        margin-top: 14px;
+        margin-bottom: 0;
+    }
+
+    /* Move the carousel lower and give it more height */
+    .recent-stories .story-carousel {
+        margin-top: 18px;
+        margin-bottom: 12px;
+        min-height: 460px;
+    }
+
+    .recent-stories .story-carousel-stage {
+        height: 430px;
+    }
+
+    /* Keep the story cards centered */
+    .recent-stories .story-carousel-stage .home-story-card {
+        min-height: 385px;
+    }
+
+    /* Move the Explore All Stories button farther down */
+    .recent-stories .recent-stories-footer {
+        margin-top: 42px;
+        padding-bottom: 12px;
+    }
+
+    .recent-stories {
+        padding-top: 65px;
+        padding-bottom: 70px;
+    }
+
+}
